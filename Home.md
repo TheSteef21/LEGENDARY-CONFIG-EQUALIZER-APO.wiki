@@ -1,0 +1,1 @@
+Welcome to the LEGENDARY-CONFIG-EQUALIZER-APO wiki!
