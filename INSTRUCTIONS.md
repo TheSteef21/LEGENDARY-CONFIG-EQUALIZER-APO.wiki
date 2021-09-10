@@ -1,3 +1,11 @@
+Text me here for help or if you want my data and plugins or the """ENCRIPTION KEY"""" https://uii.io/LEGENDARY-CHAT
+
+****************************************************************************************
+DOWNLOAD CONFIG FOR EQUALIZER APO https://uii.io/Master-Config-EA **********************
+****************************************************************************************
+
+Or just contact me here!!!
+
 Welcome to the LEGENDARY-CONFIG-EQUALIZER-APO wiki!
 
 https://www.instagram.com/steven507oficial/channel/ Follow me and contact me! 🙌
